@@ -1,4 +1,4 @@
-# Ideas
+# Idea Dump
 
 Brainstorm list of ideas for possible solutions to help caregivers and patients with Alzheimer's disease. 
 
