@@ -4,13 +4,17 @@ What challenges do caregivers face?
 
 ## Assumptions
 * Time constraints
-* Distance (living miles apart)
+** Work
+** Family _Sandwich generation_
+* Distance (living hundreds of miles apart)
 * Cultural?
-* Sandwich generation
+* You may be the only child; no siblings
 * Emotional well-being
+** Stress
 
 ## Questions
 * What if the caregiver is not healthy or has impairments?
+
 
 ## Findings
 
