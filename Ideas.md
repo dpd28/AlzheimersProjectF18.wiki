@@ -8,5 +8,11 @@ Brainstorm list of ideas for possible solutions to help caregivers and patients 
 * Second, what is missing?
 
 ### Ideas: Work in Progress
-* Wearable Device
+**Patient-focused Ideas**
+* Wearable Device for patients
+  * Easy - No complex operations
+  * Bracelet with screen
+  * Display photos, sounds of family
+
+**Caregiver-focused Ideas**
 * Call to a larger community to assist - Community network?
