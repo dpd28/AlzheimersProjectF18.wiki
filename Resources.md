@@ -10,3 +10,4 @@
 * [Alzheimer's Assocation](https://alz.org/help-support/caregiving)
 * [The Differences between Dementia and Alzheimer's Disease](https://www.healthline.com/health/alzheimers-disease/difference-dementia-alzheimers)
 * [Dealing with the early stage alzheimer's](http://dementiapathways.ie/_filecache/6f3/c92/43-early_dementia.pdf)
+* [Dr. Allen Power: Positioning and Unmet Needs in Dementia ](https://alzheimersnswlibrary.blogspot.com/2015/04/dr-allen-power-positioning-and-unmet.html)
