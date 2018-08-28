@@ -8,3 +8,4 @@
 * [The Alzheimer Spouse](https://thealzheimerspouse.com/)
 * [Living With Alzheimer's: Ethel & Matty's Story](https://www.aplaceformom.com/planning-and-advice/articles/living-with-alzheimers)
 * [Alzheimer's Assocation](https://alz.org/help-support/caregiving)
+* [The Differences between Dementia and Alzheimer's Disease](https://www.healthline.com/health/alzheimers-disease/difference-dementia-alzheimers)
