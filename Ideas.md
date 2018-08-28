@@ -11,7 +11,8 @@ Brainstorm list of ideas for possible solutions to help caregivers and patients 
 **Patient-focused Ideas**
 * Wearable Device for patients
   * Easy - No complex operations
-  * Bracelet with screen
+  * Bracelet with screen 
+  * Device which can communicate with the patient in an proper way to calm them down
   * Display photos, sounds of family
   * Maintaining Independence after Diagnosis
 
