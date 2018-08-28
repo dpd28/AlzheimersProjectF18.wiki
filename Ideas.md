@@ -18,7 +18,7 @@ Brainstorm list of ideas for possible solutions to help caregivers and patients 
   * How to communicate (language based) between the employer, family and then as the disease progresses, what language to use?
 
 **Transition**
-* What if there were a _space_ (software, app) to help manage the transition?
+* What if there were a _space_ (software, app) to help manage the transition? (e.g. _establish a plan for managing the progression of your condition_ [Source](https://www.mayoclinic.org/diseases-conditions/alzheimers-disease/in-depth/alzheimers/art-20048356))
   * Employer
   * Family / Spouse / Kids
   * Finances
