@@ -5,6 +5,9 @@ What challenges do patients face during the early stages of Alzheimer's?
 * What if you don’t have a caregiver? No kids, no community? What then?
 * Emotional awareness in the beginning, Fear, unknown. — (Therapy?) Support?
 * Frustration in communication?
+* Stigma at work and in the community — How to cope?
+* Finance Management — Quit work? Cost of long term care …
+  * Is there a guide, a deck of cards to help guide?
 
 ## Assumptions
 
