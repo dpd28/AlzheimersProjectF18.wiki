@@ -9,3 +9,4 @@
 * [Living With Alzheimer's: Ethel & Matty's Story](https://www.aplaceformom.com/planning-and-advice/articles/living-with-alzheimers)
 * [Alzheimer's Assocation](https://alz.org/help-support/caregiving)
 * [The Differences between Dementia and Alzheimer's Disease](https://www.healthline.com/health/alzheimers-disease/difference-dementia-alzheimers)
+* [Dealing with the early stage alzheimer's](http://dementiapathways.ie/_filecache/6f3/c92/43-early_dementia.pdf)
