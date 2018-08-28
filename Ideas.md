@@ -13,6 +13,9 @@ Brainstorm list of ideas for possible solutions to help caregivers and patients 
   * Easy - No complex operations
   * Bracelet with screen
   * Display photos, sounds of family
+  * Maintaining Independence after Diagnosis
+
 
 **Caregiver-focused Ideas**
 * Call to a larger community to assist - Community network?
+* **Improve language to help communicate** with a loved one with Alzheimer's disease
