@@ -7,3 +7,6 @@ What questions to ask to learn more about Alzheimer's disease and the effect it 
 3. What are the symptoms of Alzheimers?
 4. Are there games to help in the early stages?
 5. What does early stages look like?
+6. What is occupational therapy and how does it help patients with Alzheimer's Disease?
+7. What is the difference between dementia and Alzheimer's disease?
+8. How does it feel?
