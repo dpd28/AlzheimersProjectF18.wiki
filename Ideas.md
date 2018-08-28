@@ -12,11 +12,16 @@ Brainstorm list of ideas for possible solutions to help caregivers and patients 
 * Wearable Device for patients
   * Easy - No complex operations
   * Bracelet with screen 
-  * Device which can communicate with the patient in an proper way to calm them down
+  * Device which can communicate with the patient in a proper way to calm them down
   * Display photos, sounds of family
 * Maintaining Independence after Diagnosis
 
-
+**Transition**
+* What if there were a _space_ (software, app) to help manage the transition?
+  * Employer
+  * Family / Spouse / Kids
+  * Finances
+  * Long term care
 
 **Caregiver-focused Ideas**
 * Call to a larger community to assist - Community network?
