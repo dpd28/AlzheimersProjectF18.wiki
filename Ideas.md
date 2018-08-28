@@ -15,12 +15,15 @@ Brainstorm list of ideas for possible solutions to help caregivers and patients 
   * Device which can communicate with the patient in a proper way to calm them down
   * Display photos, sounds of family
 * Maintaining Independence after Diagnosis
+  * How to communicate (language based) between the employer, family and then as the disease progresses, what language to use?
 
 **Transition**
 * What if there were a _space_ (software, app) to help manage the transition?
   * Employer
   * Family / Spouse / Kids
   * Finances
+    * What are the steps to organizing your finances?
+    * Are caregivers aware of what the full financial picture looks like?
   * Long term care
 
 **Caregiver-focused Ideas**
