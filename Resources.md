@@ -3,3 +3,8 @@
 * [Bob and Diane Fund](http://www.bobanddianefund.org/): A grant for photographers
 * [Alzheimer's: The Journey](https://abitofbriansbrilliance.com/): First person account of living with Alzheimer's disease
 * [Memory People](https://www.facebook.com/groups/180666768616259/)
+* [YouTube video from 2012](https://www.youtube.com/watch?v=LL_Gq7Shc-Y)
+* [Another World: People With Alzheimer's Share Their Perspectives](https://www.agingcare.com/Articles/alzheimers-patients-share-their-experiences-153702.htm)
+* [The Alzheimer Spouse](https://thealzheimerspouse.com/)
+* [Living With Alzheimer's: Ethel & Matty's Story](https://www.aplaceformom.com/planning-and-advice/articles/living-with-alzheimers)
+* [Alzheimer's Assocation](https://alz.org/help-support/caregiving)
