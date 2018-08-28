@@ -12,3 +12,5 @@
 * [Dealing with the early stage alzheimer's](http://dementiapathways.ie/_filecache/6f3/c92/43-early_dementia.pdf)
 * [Dr. Allen Power: Positioning and Unmet Needs in Dementia ](https://alzheimersnswlibrary.blogspot.com/2015/04/dr-allen-power-positioning-and-unmet.html)
 * [Music and Alzheimer's Disease Anxiety](https://www.medicalnewstoday.com/articles/321677.php)
+* [Personalized Music Programs Could Ease Some Alzheimer Symptoms](https://www.aarp.org/health/brain-health/info-2018/music-therapy-alzheimers-symptoms.html)
+* [Alive Inside [Movie]](https://www.aliveinside.us/#land)
