@@ -44,7 +44,7 @@ What challenges do patients face during the early stages of Alzheimer's?
 >9. Withdrawal from work or social activities.
 
 >10. Changes in mood and personality
->They become confused, suspicious, depressed, fearful or anxious. They may be easily upset at home, at work, with friends or in places where they are out of their comfort zone
+>They become confused, suspicious, depressed, fearful or anxious. They may be easily upset at home, at work, with friends or in places where they are out of their comfort zone.
 >[Source](https://www.alz.org/alzheimers-dementia/10_signs)
 
 >In the early stages many people with this illness will retain good insight and may be conscious of their difficulties. Consequently they may feel embarrassed and frustrated, aware they are no longer able to do things that caused no difficulty in the past. Patients may be reluctant to see a doctor because they are afraid or not ready to hear about their condition. The person may feel stigmatised or labelled and may think that others will perceive all his/her behaviour as inadequate or clumsy.
