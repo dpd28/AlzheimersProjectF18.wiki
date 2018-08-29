@@ -10,3 +10,5 @@ What questions to ask to learn more about Alzheimer's disease and the effect it 
 6. What is occupational therapy and how does it help patients with Alzheimer's Disease?
 7. What is the difference between dementia and Alzheimer's disease?
 8. How does it feel?
+9. How did you find their first symptoms?
+10. How did you feel after you found the first symptoms? How do you feel right now? （What made that transition?)
