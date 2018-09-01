@@ -12,6 +12,7 @@ Example: Daily News. Alzheimer's patients have trouble discerning news from real
 **Photos**. A way for caregivers to upload images quickly and easily
 
 **Music**. A way for caregivers to add music from iTunes or Amazon Prime or maybe Spotify or Pandora?
+"Music can be powerful. Studies have shown music may reduce agitation and improve behavioral issues that are common in the middle-stages of the disease" [Source](https://alz.org/help-support/caregiving/daily-care/art-music)
 
 **TV Shows and Movies**. A way for caregivers to select specific channels and/or shows. Certain TV shows and especially the news can agitate people with Alzheimer's. "Watching TV can also prove to be a frustrating experience for a person with dementia. As their cognitive abilities become more limited, it is hard to follow the plot lines of a show and keep track of the characters’ names. " [Source](http://www.benrose.org/resources/article-alzheimers-tv.cfm)
 
